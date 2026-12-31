@@ -73,4 +73,6 @@ SkillSYNC/
 
 ## Deployment (Vercel)
 
+Website Link: https://skillsync-sooty-iota.vercel.app/
+
 This repository includes `vercel.json` and an automatic `/tmp` SQLite fallback when running in a serverless environment (`VERCEL=1`). Import the repository into [Vercel](https://vercel.com/) with the framework preset set to **Other** to deploy directly.
